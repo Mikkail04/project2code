@@ -5,7 +5,7 @@ tags = {
     "NOTE", 
 }
 
-with open("gedcomfile.ged", "r") as f:
+with open("My-Family-7-Jun-2026-023209703.ged", "r") as f:
     for line in f:
         line = line.strip()
         fields = line.split()
